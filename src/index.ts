@@ -34,7 +34,7 @@ const app = new App({
     message.subtype === 'file_share' ||
     message.subtype === 'thread_broadcast'
   ) {
-    await say(`buddy no cuss words <@${message.user}>`);
+    await say(`buddy no cuss words`);
   }
 });
 
@@ -45,7 +45,7 @@ const app = new App({
     message.subtype === 'file_share' ||
     message.subtype === 'thread_broadcast'
   ) {
-    await say(`buddy no cuss words <@${message.user}>`);
+    await say(`buddy no cuss words`);
   }
 });
 
